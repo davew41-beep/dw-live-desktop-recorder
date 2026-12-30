@@ -14,7 +14,7 @@ Created & designed by **Dave White (W3VAD)** — DW Tools.
 
 | Feature | Other Recorders / Studios | Live Desktop Recorder |
 |---|---|---|
-| Self-contained Windows installer (zero extra downloads) | ❌ | ✅ |
+| Zero plugins, add-on packs, or extra downloads needed | ❌ | ✅ |
 | True native 4K 30 fps GPU capture (`RTX NVENC`) | ❌ Often capped at 720p/1080p | ✅ |
 | Unlimited recording length & file size (until drive is full) | ❌ 30s / time-capped tiers | ✅ |
 | Zero monthly fee, zero watermarks, zero ads | ❌ Up to $40/mo | ✅ |
