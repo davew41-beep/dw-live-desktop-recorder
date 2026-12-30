@@ -14,7 +14,7 @@ Created & designed by **Dave White (W3VAD)** — DW Tools.
 
 | Feature | Other Recorders / Studios | Live Desktop Recorder |
 |---|---|---|
-| Single portable Windows EXE (no installer needed) | ❌ | ✅ |
+| Self-contained Windows installer (zero extra downloads) | ❌ | ✅ |
 | True native 4K 30 fps GPU capture (`RTX NVENC`) | ❌ Often capped at 720p/1080p | ✅ |
 | Unlimited recording length & file size (until drive is full) | ❌ 30s / time-capped tiers | ✅ |
 | Zero monthly fee, zero watermarks, zero ads | ❌ Up to $40/mo | ✅ |
@@ -50,11 +50,12 @@ Created & designed by **Dave White (W3VAD)** — DW Tools.
 
 ## Quick Start
 
-1. Download **`DW-Live-Desktop-Recorder-1.0.0-win-x64.zip`** from **Releases** and extract **`DW Presentation Pimp.exe`**.
-2. Double-click to run (Windows 10/11 x64 — no installer required).
-3. Click **`OK — CONTINUE`** on the splash screen.
+1. Download **`Live-Desktop-Recorder-Setup-1.0.0.zip`** from **Releases** and extract **`Live Desktop Recorder Setup 1.0.0.exe`**.
+2. Run the Setup installer (Windows 10/11 x64 — completely self-contained, zero extra downloads).
+3. Launch **Live Desktop Recorder** and click **`OK — CONTINUE`** on the splash screen.
 4. Pick your **MIC**, **VB-CABLE** (optional — connects straight to DW Voice Board), and **PC SOUND** levels.
 5. Click **`● RECORD MP4`**, choose where to save your file, and record — drag the bar anywhere, click **`+ TEXT`** to float crisp borderless text right over your screen, tap **`❚❚ PAUSE`** / **`▶ RESUME`** anytime, drop **`★ MARK`** YouTube chapter timestamps, and hit **`■ STOP`** to finalize in the background with zero freeze.
+6. Checks GitHub Releases automatically on startup (or press **`F9`** anytime to check manually).
 
 Read the full manual in [HELP_AND_ABOUT.md](HELP_AND_ABOUT.md) or press **`F1`** inside the app.
 

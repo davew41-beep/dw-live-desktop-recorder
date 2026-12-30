@@ -48,7 +48,7 @@ Unlike studio apps that bury your audio sliders in menus or charge monthly fees 
 ## Keyboard Shortcuts & Blind Accessibility
 
 - **`F1`** — Open Help & About
-- **`F9`** — Portable version info
+- **`F9`** — Check for Updates (also checks automatically on startup)
 - **`—`** — Minimize bar
 - **`✕`** — Close program
 
